@@ -1,12 +1,12 @@
-# frida-ios-dump
+# ipa-decryptor
 
 A Python tool for decrypting and extracting IPAs from jailbroken iOS devices using Frida.
 
 ## Overview
 
-frida-ios-dump injects a Frida script into a running iOS application to read the decrypted binary pages from memory, patches the `LC_ENCRYPTION_INFO` load command to mark the binary as unencrypted, and transfers the result — along with the full app bundle — back to your machine via SCP, producing a ready-to-use IPA.
+ipa-decryptor injects a Frida script into a running iOS application to read the decrypted binary pages from memory, patches the `LC_ENCRYPTION_INFO` load command to mark the binary as unencrypted, and transfers the result — along with the full app bundle — back to your machine via SCP, producing a ready-to-use IPA.
 
-This is a modernized fork of [AloneMonkey/frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump), which has not been updated in 8+ years. The original codebase was incompatible with Frida 16+ due to several removed and renamed APIs. This fork fixes all of those breaking changes and drops Python 2 support.
+Based on [AloneMonkey/frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump), which has not been updated in 8+ years. The original codebase was incompatible with Frida 16+ due to several removed and renamed APIs. This version fixes all of those breaking changes and drops Python 2 support.
 
 ## What Changed
 

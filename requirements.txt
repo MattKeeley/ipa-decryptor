@@ -1,0 +1,4 @@
+frida
+paramiko
+scp
+tqdm
